@@ -1,0 +1,1 @@
+body{margin:0;font-family:Arial,sans-serif}.navbar{background:#1f2937;color:white;padding:15px 30px;display:flex;justify-content:space-between}.navbar a{color:white;margin-left:15px;text-decoration:none}.products{display:flex;flex-wrap:wrap;gap:20px;padding:30px}.card{width:250px;background:white;padding:15px}.card img,.detail img{width:100%}.detail{padding:40px}
